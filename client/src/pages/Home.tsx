@@ -24,42 +24,49 @@ export default function Home() {
       description:
         "Developed RESTful APIs using Python FastAPI with comprehensive DevOps operations including CI/CD, containerization, deployment, and monitoring.",
       technologies: ["Python", "FastAPI", "Docker", "CI/CD"],
-      link: "#",
+      link: "https://play.google.com/store/apps/details?id=quickmath.aimathsolver.photo.math.homeworkhelper.scan.solve&pcampaignid=web_share",
     },
     {
       title: "AI Transcribe App",
       description:
         "AI-powered transcription backend using Django REST Framework for online meetings, lectures, and documentaries with optimized scalability and end-to-end DevOps management.",
       technologies: ["Python", "Django REST", "AI", "Speech-to-Text"],
-      link: "#",
+      link: "https://play.google.com/store/apps/details?id=com.ai.speechtotext.aitranscriber.voicetotext&pcampaignid=web_share",
     },
     {
       title: "AI Chat Keyboard: Smart Typing",
       description:
         "FastAPI backend with grammar correction, AI message replies, and multilingual translation. Managed cloud deployment, monitoring, and performance tuning.",
       technologies: ["Python", "FastAPI", "NLP", "Translation"],
-      link: "#",
+      link: "https://play.google.com/store/apps/details?id=com.aichat.keyboardai.chat.translate.grammarcheck.keyboard.chatbot&pcampaignid=web_share",
     },
     {
       title: "OfferLanded - Job Search Platform",
       description:
         "All-in-one job preparation suite with AI Resume Builder, Resume Optimizer, AI Copilot Chatbot, and Mock Interviewer using OpenAI and Gemini LLMs deployed on cloud platforms.",
       technologies: ["Python", "LLMs", "OpenAI", "Gemini"],
-      link: "#",
+      link: "https://offerlanded.com/",
+    },
+    {
+      title: "Job Search – Find My Job",
+      description:
+        "Developed and deployed Python-based AI APIs for a career assistant platform, including an AI resume builder, optimizer, copilot chatbot, and mock interviewer. Leveraged LLMs (OpenAI, Gemini) to deliver scalable, cloud-hosted, and ATS-optimized solutions for personalized career support.",
+      technologies: ["Python", "LLMs", "OpenAI","Web Scraping" "Gemini"],
+      link: "https://play.google.com/store/apps/details?id=jobsearch.resumebuilder.findjobs.resumescan",
     },
     {
       title: "SOAPsuds - Medical Documentation Platform",
       description:
         "Django REST Framework backend for medical documentation with Nova-2 transcription, OpenAI GPT note generation, RAG pipeline for medical codes, deployed on GCP Kubernetes with SOC2 + HIPAA compliance.",
       technologies: ["Django", "GCP", "Kubernetes", "HIPAA", "RAG"],
-      link: "#",
+      link: "https://soapsuds.io/",
     },
     {
       title: "NoteIQ - Transcription & Meeting Assistant",
       description:
         "Django REST backend for voice transcription and AI chatbot with Nova-2/GPT integration. Features action item generation, question suggestions, and conversational queries. Deployed on GCP Cloud Run with PostgreSQL optimization.",
       technologies: ["Django", "GCP", "PostgreSQL", "Nova-2", "GPT"],
-      link: "#",
+      link: "https://play.google.com/store/apps/details?id=com.NoteIQ.Transcribe.voice.notes",
     },
     {
       title: "Skin App - Facial Scan & Skincare Platform",
