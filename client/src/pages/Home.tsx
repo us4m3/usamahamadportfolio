@@ -48,13 +48,6 @@ export default function Home() {
       link: "https://offerlanded.com/",
     },
     {
-      title: "Job Search – Find My Job",
-      description:
-        "Developed and deployed Python-based AI APIs for a career assistant platform, including an AI resume builder, optimizer, copilot chatbot, and mock interviewer. Leveraged LLMs (OpenAI, Gemini) to deliver scalable, cloud-hosted, and ATS-optimized solutions for personalized career support.",
-      technologies: ["Python", "LLMs", "OpenAI","Web Scraping" "Gemini"],
-      link: "https://play.google.com/store/apps/details?id=jobsearch.resumebuilder.findjobs.resumescan",
-    },
-    {
       title: "SOAPsuds - Medical Documentation Platform",
       description:
         "Django REST Framework backend for medical documentation with Nova-2 transcription, OpenAI GPT note generation, RAG pipeline for medical codes, deployed on GCP Kubernetes with SOC2 + HIPAA compliance.",
@@ -66,7 +59,7 @@ export default function Home() {
       description:
         "Django REST backend for voice transcription and AI chatbot with Nova-2/GPT integration. Features action item generation, question suggestions, and conversational queries. Deployed on GCP Cloud Run with PostgreSQL optimization.",
       technologies: ["Django", "GCP", "PostgreSQL", "Nova-2", "GPT"],
-      link: "https://play.google.com/store/apps/details?id=com.NoteIQ.Transcribe.voice.notes",
+      link: "https://play.google.com/store/apps/details?id=com.NoteIQ.Transcribe.voice.notes&hl=en",
     },
     {
       title: "Skin App - Facial Scan & Skincare Platform",
