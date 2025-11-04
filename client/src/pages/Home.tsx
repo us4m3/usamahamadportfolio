@@ -199,6 +199,7 @@ export default function Home() {
               { label: "About", id: "about" },
               { label: "Skills", id: "skills" },
               { label: "Certifications", id: "certifications" },
+              { label: "Automation", id: "automation" },
               { label: "Projects", id: "projects" },
               { label: "Contact", id: "contact" },
             ].map((item) => (
@@ -368,6 +369,99 @@ export default function Home() {
                 </p>
               </Card>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* AI Automation Expert Section */}
+      <section id="automation" className="py-20 px-4">
+        <div className="container mx-auto max-w-5xl">
+          <h2 className="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+            AI Automation Expert
+          </h2>
+          <div className="grid md:grid-cols-2 gap-8">
+            <Card className="bg-slate-800 border-slate-700 p-8 hover:border-blue-400 transition-colors">
+              <h3 className="text-2xl font-semibold text-blue-400 mb-4">🤖 n8n Workflow Automation</h3>
+              <ul className="space-y-3 text-slate-300">
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Expert in designing and implementing complex n8n workflows for enterprise automation</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Integration with 100+ APIs and services (Slack, Teams, Google Workspace, Salesforce, HubSpot)</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Custom node development and webhook management for real-time data processing</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Error handling, retry logic, and workflow optimization for production reliability</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Self-hosted n8n deployment on Docker, Kubernetes, and cloud platforms</span>
+                </li>
+              </ul>
+            </Card>
+            <Card className="bg-slate-800 border-slate-700 p-8 hover:border-blue-400 transition-colors">
+              <h3 className="text-2xl font-semibold text-blue-400 mb-4">🧠 OpenAI Agent Development</h3>
+              <ul className="space-y-3 text-slate-300">
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Building intelligent AI agents using OpenAI GPT-4, GPT-4 Turbo, and latest models</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Function calling and tool use for autonomous task execution and decision making</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Multi-step reasoning, memory management, and context preservation in conversations</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Integration with n8n for workflow automation powered by AI decision-making</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400 mt-1">•</span>
+                  <span>Cost optimization, rate limiting, and prompt engineering for efficient API usage</span>
+                </li>
+              </ul>
+            </Card>
+          </div>
+          <div className="mt-8 grid md:grid-cols-3 gap-6">
+            <Card className="bg-slate-700 border-slate-600 p-6">
+              <h4 className="text-lg font-semibold text-cyan-400 mb-3">Use Cases Implemented</h4>
+              <ul className="space-y-2 text-sm text-slate-300">
+                <li>✓ Customer support automation</li>
+                <li>✓ Lead qualification & nurturing</li>
+                <li>✓ Document processing & extraction</li>
+                <li>✓ Email & message automation</li>
+                <li>✓ Data enrichment & validation</li>
+              </ul>
+            </Card>
+            <Card className="bg-slate-700 border-slate-600 p-6">
+              <h4 className="text-lg font-semibold text-cyan-400 mb-3">Integration Expertise</h4>
+              <ul className="space-y-2 text-sm text-slate-300">
+                <li>✓ Slack & Microsoft Teams</li>
+                <li>✓ Email systems (Gmail, Outlook)</li>
+                <li>✓ CRM platforms (Salesforce, HubSpot)</li>
+                <li>✓ Databases (PostgreSQL, MongoDB)</li>
+                <li>✓ Cloud storage (AWS S3, Google Drive)</li>
+              </ul>
+            </Card>
+            <Card className="bg-slate-700 border-slate-600 p-6">
+              <h4 className="text-lg font-semibold text-cyan-400 mb-3">Deployment & Scaling</h4>
+              <ul className="space-y-2 text-sm text-slate-300">
+                <li>✓ Self-hosted n8n instances</li>
+                <li>✓ Docker containerization</li>
+                <li>✓ Kubernetes orchestration</li>
+                <li>✓ CI/CD pipeline integration</li>
+                <li>✓ Monitoring & alerting setup</li>
+              </ul>
+            </Card>
           </div>
         </div>
       </section>

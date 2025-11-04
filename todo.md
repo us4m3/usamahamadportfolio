@@ -21,3 +21,7 @@
 
 ## AI Projects to Add
 - [x] Add AI projects from user's list to portfolio
+
+## Docker & AI Automation
+- [x] Create Dockerfile for portfolio project
+- [x] Add AI Automation Expert section with n8n and OpenAI agent details
